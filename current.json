@@ -1,8 +1,12 @@
 {
-  "status": "between_phases",
+  "status": "in_phase",
   "release": "2613",
   "start": "2026-12-14",
   "end": "2027-01-08",
-  "days_until_start": 1,
-  "today": "2026-12-13"
+  "day": 1,
+  "total_days": 26,
+  "days_remaining": 25,
+  "next_release": null,
+  "next_start": null,
+  "today": "2026-12-14"
 }
